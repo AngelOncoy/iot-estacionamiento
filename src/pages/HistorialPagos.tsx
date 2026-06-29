@@ -1,10 +1,14 @@
-import Sidebar from "../components/Sidebar";
+import Sidebar, { type SidebarPage } from "../components/Sidebar";
 import Topbar from "../components/Topbar";
 
-export default function HistorialPagos() {
+interface HistorialPagosProps {
+    onNavigate: (page: SidebarPage) => void;
+}
+
+export default function HistorialPagos({ onNavigate }: HistorialPagosProps) {
     return (
         <div className="bg-background text-on-surface min-h-screen flex">
-            <Sidebar activePage="historial" />
+            <Sidebar activePage="historial" onNavigate={onNavigate} />
 
             <main className="flex-1 ml-[260px] flex flex-col min-h-screen">
                 <Topbar userInitials="JD" />
