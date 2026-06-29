@@ -1,7 +1,7 @@
-import HistorialPagos from "./pages/HistorialPagos";
+import LogsAuditoria from "./pages/LogsAuditoria";
 
 function App() {
-  return <HistorialPagos />;
+  return <LogsAuditoria />;
 }
 
 export default App;
