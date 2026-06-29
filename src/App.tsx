@@ -1,7 +1,7 @@
-import DashboardEnVivo from "./pages/DashboardEnVivo";
+import HistorialPagos from "./pages/HistorialPagos";
 
 function App() {
-  return <DashboardEnVivo />;
+  return <HistorialPagos />;
 }
 
 export default App;
